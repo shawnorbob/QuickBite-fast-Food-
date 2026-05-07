@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orders – QuickBite</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .navbar { display:flex; justify-content:space-between; align-items:center; padding:16px 20px 12px; }
+    .logo { object-fit:contain; filter:sepia(0.4); }
+  </style>
+</head>
+<body>
+<div class="navbar">
+  <h2 style="color:antiquewhite;">QuickBite</h2>
+  <img class="logo" src="logo.png" alt="Logo" style="height:34px;width:28px;">
+</div>
+<div class="container" style="background-color:paleturquoise;">
+  <h1>Your Orders</h1>
+  <ul id="orderList"></ul>
+  <h2 id="total"></h2>
+  <p id="emptyMessage"></p>
+  <br><br>
+  <p style="color:brown;">
+    Click <b>"Include Delivery"</b> only if you want your order delivered to you.
+  </p>
+  <button onclick="includeDelivery()" style="color:blue;background-color:aquamarine;">
+    Include Delivery
+  </button>
+  <input type="number" id="mobile" placeholder="Enter mobile number for delivery" style="display:none;margin:20px auto;">
+  <input type="text" id="location" placeholder="Enter location for delivery" style="display:none;margin:20px auto;">
+  <br><br>
+  <button onclick="clearOrders()">Clear Orders</button>
+  <button onclick="proceedToPayment()">Proceed to Payment</button>
+  <br><br>
+  <a href="menu.html"><button>Go Back to Menu</button></a>
+</div>
+<script src="script1.js"></script>
+</body>
+</html>

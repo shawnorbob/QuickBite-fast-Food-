@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu – QuickBite</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .navbar { display:flex; justify-content:space-between; align-items:center; padding:16px 20px 12px; }
+    .logo { object-fit:contain; filter:sepia(0.4); }
+  </style>
+</head>
+<body>
+<div class="navbar">
+  <h2 style="color:antiquewhite;">QuickBite</h2>
+  <img class="logo" src="logo.png" alt="Logo" style="height:34px;width:28px;">
+</div>
+<h4 id="welcomeUser" style="text-align:center;"></h4>
+<div class="container" style="background-color:paleturquoise;">
+  <h1>Menu</h1>
+
+  <!-- BURGERS -->
+  <br><h2>Burgers</h2><br>
+  <div class="menu-grid">
+
+    <div class="card">
+      <img src="crispyCB.png" alt="Crispy Chicken Burger" style="height:86px;width:86px;">
+      <h4>Crispy Chicken Burger</h4>
+      <p class="price">$800</p>
+      <input type="number" id="Crispy Chicken Burger-qty" value="1" min="1">
+      <button onclick="orderItem('Crispy Chicken Burger')">Add</button>
+    </div>
+
+    <div class="card">
+      <img src="cheeseB.png" alt="Cheese Burger" style="height:86px;width:86px;">
+      <h4>Cheese Burger</h4>
+      <p class="price">$1100</p>
+      <label style="color:black;">Meat type: Chicken or Beef</label>
+      <input type="text" id="Cheese Burger-type" placeholder="Meat type" style="width:97%;height:32px;text-align:center;">
+      <input type="number" id="Cheese Burger-qty" value="1" min="1">
+      <button onclick="orderItem(this)">Add</button>
+    </div>
+
+    <div class="card">
+      <img src="veggie.png" alt="Veggie Burger" style="height:86px;width:86px;">
+      <h4>Veggie Burger</h4>
+      <p class="price">$800</p>
+      <input type="number" id="Veggie Burger-qty" value="1" min="1">
+      <button onclick="orderItem('Veggie Burger')">Add</button>
+    </div>
+
+    <div class="card">
+      <img src="beefB.png" alt="Beef Burger" style="height:86px;width:86px;">
+      <h4>Beef Burger</h4>
+      <p class="price">$800</p>
+      <input type="number" id="Beef Burger-qty" value="1" min="1">
+      <button onclick="orderItem('Beef Burger')">Add</button>
+    </div>
+
+  </div>
+
+  <!-- PIZZA -->
+  <br><br><h2>Pizza</h2><br>
+  <div class="menu-grid">
+
+    <div class="card">
+      <img src="pepP.png" alt="Pepperoni Pizza" style="height:86px;width:86px;">
+      <h4>Pepperoni Pizza</h4>
+      <p class="price">$1000</p>
+      <input type="number" id="Pepperoni Pizza-qty" value="1" min="1">
+      <button onclick="orderItem('Pepperoni Pizza')">Add</button>
+    </div>
+
+    <div class="card">
+      <img src="chickenP.png" alt="Chicken Pizza" style="height:86px;width:86px;">
+      <h4>Chicken Pizza</h4>
+      <p class="price">$1000</p>
+      <input type="number" id="Chicken Pizza-qty" value="1" min="1">
+      <button onclick="orderItem('Chicken Pizza')">Add</button>
+    </div>
+
+    <div class="card">
+      <img src="cheeseP.png" alt="Cheese Pizza" style="height:86px;width:86px;">
+      <h4>Cheese Pizza</h4>
+      <p class="price">$1300</p>
+      <input type="number" id="Cheese Pizza-qty" value="1" min="1">
+      <button onclick="orderItem('Cheese Pizza')">Add</button>
+    </div>
+
+    <div class="card">
+      <img src="veggieP.png" alt="Vegetarian Pizza" style="height:86px;width:86px;">
+      <h4>Vegetarian Pizza</h4>
+      <p class="price">$1000</p>
+      <input type="number" id="Vegetarian Pizza-qty" value="1" min="1">
+      <button onclick="orderItem('Vegetarian Pizza')">Add</button>
+    </div>
+
+  </div>
+
+  <!-- MEALS -->
+  <br><br><h2>Meals</h2><br>
+  <div class="menu-grid">
+
+    <div class="card">
+      <img src="r&c.png" alt="Rice & Chicken" style="height:86px;width:86px;">
+      <h4>Rice &amp; Chicken</h4>
+      <p class="price">$800</p>
+      <label style="color:black;">Chicken: Jerk, Fry &amp; Bake or BBQ</label>
+      <label style="color:black;">Rice: Plain or Rice &amp; Peas</label>
+      <input type="text" id="Rice & Chicken-type" placeholder="Food type" style="width:97%;height:32px;text-align:center;">
+      <input type="number" id="Rice & Chicken-qty" value="1" min="1">
+      <button onclick="orderItem(this)">Add</button>
+    </div>
+
+    <div class="card">
+      <img src="3PM.png" alt="3 Piece Meal" style="height:86px;width:86px;">
+      <h4>3 Piece Meal</h4>
+      <p class="price">$1300</p>
+      <label style="color:black;">Chicken: Jerk, Fry &amp; Bake</label>
+      <input type="text" id="3 Piece Meal-type" placeholder="Chicken type" style="width:97%;height:32px;text-align:center;">
+      <input type="number" id="3 Piece Meal-qty" value="1" min="1">
+      <button onclick="orderItem(this)">Add</button>
+    </div>
+
+    <div class="card">
+      <img src="2PM.png" alt="2 Piece Meal" style="height:86px;width:86px;">
+      <h4>2 Piece Meal</h4>
+      <p class="price">$800</p>
+      <label style="color:black;">Chicken: Jerk, Fry &amp; Bake</label>
+      <input type="text" id="2 Piece Meal-type" placeholder="Chicken type" style="width:97%;height:32px;text-align:center;">
+      <input type="number" id="2 Piece Meal-qty" value="1" min="1">
+      <button onclick="orderItem(this)">Add</button>
+    </div>
+
+  </div>
+
+  <!-- BREAKFAST -->
+  <br><br><h2>Breakfast</h2><br>
+  <div class="menu-grid">
+
+    <div class="card">
+      <img src="badD.png" alt="Bad Dog" style="height:86px;width:86px;">
+      <h4>Bad Dog</h4>
+      <p class="price">$500</p>
+      <input type="number" id="Bad Dog-qty" value="1" min="1">
+      <button onclick="orderItem('Bad Dog')">Add</button>
+    </div>
+
+    <div class="card">
+      <img src="ebc.png" alt="Egg, Bacon & Cheese Sandwich" style="height:86px;width:86px;">
+      <h4>Egg, Bacon &amp; Cheese Sandwich</h4>
+      <p class="price">$700</p>
+      <input type="number" id="Egg, Bacon & Cheese Sandwich-qty" value="1" min="1">
+      <button onclick="orderItem('Egg, Bacon &amp; Cheese Sandwich')">Add</button>
+    </div>
+
+    <div class="card">
+      <img src="fishS.png" alt="Fish Sandwich" style="height:86px;width:86px;">
+      <h4>Fish Sandwich</h4>
+      <p class="price">$700</p>
+      <input type="number" id="Fish Sandwich-qty" value="1" min="1">
+      <button onclick="orderItem('Fish Sandwich')">Add</button>
+    </div>
+
+  </div>
+
+  <!-- OTHER ITEMS -->
+  <br><br><h2>Other Items</h2><br>
+  <div class="menu-grid">
+
+    <div class="card">
+      <img src="fries.png" alt="Fries Only" style="height:86px;width:86px;">
+      <h4>Fries Only</h4>
+      <p class="price">$300</p>
+      <input type="number" id="Fries Only-qty" value="1" min="1">
+      <button onclick="orderItem('Fries Only')">Add</button>
+    </div>
+
+    <div class="card">
+      <img src="salad.png" alt="Salad" style="height:86px;width:86px;">
+      <h4>Salad</h4>
+      <p class="price">$400</p>
+      <label style="color:black;">Meat: Chicken, Pork, Meatballs, Shrimp or None</label>
+      <input type="text" id="Salad-type" placeholder="Meat type" style="width:97%;height:32px;text-align:center;">
+      <input type="number" id="Salad-qty" value="1" min="1">
+      <button onclick="orderItem(this)">Add</button>
+    </div>
+
+    <div class="card">
+      <img src="noodles.png" alt="Noodles" style="height:86px;width:86px;">
+      <h4>Noodles</h4>
+      <p class="price">$600</p>
+      <label style="color:black;">Meat: Chicken, Beef or Shrimp</label>
+      <input type="text" id="Noodles-type" placeholder="Meat type" style="width:97%;height:32px;text-align:center;">
+      <input type="number" id="Noodles-qty" value="1" min="1">
+      <button onclick="orderItem(this)">Add</button>
+    </div>
+
+    <div class="card">
+      <img src="pie.png" alt="Meat Pie" style="height:86px;width:86px;">
+      <h4>Meat Pie</h4>
+      <p class="price">$1500</p>
+      <label style="color:black;">Meat: Chicken, Beef or Pork</label>
+      <input type="text" id="Meat Pie-type" placeholder="Meat type" style="width:97%;height:32px;text-align:center;">
+      <input type="number" id="Meat Pie-qty" value="1" min="1">
+      <button onclick="orderItem(this)">Add</button>
+    </div>
+
+  </div>
+
+  <!-- BEVERAGES -->
+  <br><br><h2>Beverages</h2><br>
+  <div class="menu-grid">
+
+    <div class="card">
+      <img src="bigga.png" alt="Bigga Soda" style="height:86px;width:86px;">
+      <h4>Bigga Soda</h4>
+      <p class="price">$150</p>
+      <label style="color:black;">Flavours: Fruit Punch, Apple, Pineapple, Orange, Grape, Ginger Beer, Jamaica Cola</label>
+      <input type="text" id="Bigga Soda-type" placeholder="Flavour" style="width:97%;height:32px;text-align:center;">
+      <input type="number" id="Bigga Soda-qty" value="1" min="1">
+      <button onclick="orderItem(this)">Add</button>
+    </div>
+
+    <div class="card">
+      <img src="box.png" alt="Box Juice" style="height:86px;width:86px;">
+      <h4>Box Juice</h4>
+      <p class="price">$150</p>
+      <label style="color:black;">Flavours: Fruit Punch, Cherry Pineapple, Pineapple, Orange, Limeade, Ginger Beer, Sorrel</label>
+      <input type="text" id="Box Juice-type" placeholder="Flavour" style="width:97%;height:32px;text-align:center;">
+      <input type="number" id="Box Juice-qty" value="1" min="1">
+      <button onclick="orderItem(this)">Add</button>
+    </div>
+
+    <div class="card">
+      <img src="tru.png" alt="Tru Juice" style="height:86px;width:86px;">
+      <h4>Tru Juice</h4>
+      <p class="price">$150</p>
+      <label style="color:black;">Flavours: Fruit Punch, Guava Pineapple, Mango Orange Pineapple, Orange, June Plum, Apple</label>
+      <input type="text" id="Tru Juice-type" placeholder="Flavour" style="width:97%;height:32px;text-align:center;">
+      <input type="number" id="Tru Juice-qty" value="1" min="1">
+      <button onclick="orderItem(this)">Add</button>
+    </div>
+
+    <div class="card">
+      <img src="sprite.png" alt="Sprite" style="height:86px;width:86px;">
+      <h4>Sprite</h4>
+      <p class="price">$150</p>
+      <input type="number" id="Sprite-qty" value="1" min="1">
+      <button onclick="orderItem('Sprite')">Add</button>
+    </div>
+
+    <div class="card">
+      <img src="coco.png" alt="Coca Cola" style="height:86px;width:86px;">
+      <h4>Coca Cola</h4>
+      <p class="price">$150</p>
+      <input type="number" id="Coca Cola-qty" value="1" min="1">
+      <button onclick="orderItem('Coca Cola')">Add</button>
+    </div>
+
+    <div class="card">
+      <img src="water.png" alt="Water" style="height:86px;width:86px;">
+      <h4>Water</h4>
+      <p class="price">$100</p>
+      <input type="number" id="Water-qty" value="1" min="1">
+      <button onclick="orderItem('Water')">Add</button>
+    </div>
+
+  </div>
+
+  <!-- TEA CHOICES -->
+  <br><br><h2>Tea Choices</h2><br>
+  <div class="menu-grid">
+
+    <div class="card">
+      <h3>Hot Chocolate</h3>
+      <p class="price">$250</p>
+      <input type="number" id="Hot Chocolate-qty" value="1" min="1">
+      <button onclick="orderItem('Hot Chocolate')">Add</button>
+    </div>
+
+    <div class="card">
+      <h3>Hot Coffee</h3>
+      <p class="price">$300</p>
+      <input type="number" id="Hot Coffee-qty" value="1" min="1">
+      <button onclick="orderItem('Hot Coffee')">Add</button>
+    </div>
+
+    <div class="card">
+      <h3>Mint Tea</h3>
+      <p class="price">$200</p>
+      <input type="number" id="Mint Tea-qty" value="1" min="1">
+      <button onclick="orderItem('Mint Tea')">Add</button>
+    </div>
+
+    <div class="card">
+      <h3>Milo Tea</h3>
+      <p class="price">$250</p>
+      <input type="number" id="Milo Tea-qty" value="1" min="1">
+      <button onclick="orderItem('Milo Tea')">Add</button>
+    </div>
+
+  </div>
+
+  <br>
+  <button onclick="cancelMenu()">Cancel</button>
+  <a href="orders.html"><button>View Orders</button></a>
+  <p id="message"></p>
+</div>
+<script src="script1.js"></script>
+</body>
+</html>
